@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[---Data base connection Estabilishes---]]>
+    </line>
+    <line>
+      <![CDATA[Browser got launch]]>
+    </line>
+    <line>
+      <![CDATA[navigated to login page]]>
+    </line>
+    <line>
+      <![CDATA[login sucessfullt]]>
+    </line>
+    <line>
+      <![CDATA[---database connection disconnected--]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-08-07T16:27:05 IST" name="Default suite" finished-at="2025-08-07T16:27:13 IST" duration-ms="8174">
+    <groups>
+    </groups>
+    <test started-at="2025-08-07T16:27:05 IST" name="Default test" finished-at="2025-08-07T16:27:13 IST" duration-ms="8174">
+      <class name="dataprovider_001.LoginpageTest">
+        <test-method is-config="true" signature="beforeSuiteConfig()[pri:0, instance:dataprovider_001.LoginpageTest@40005471]" started-at="2025-08-07T16:27:05 IST" name="beforeSuiteConfig" finished-at="2025-08-07T16:27:05 IST" duration-ms="19" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[---Data base connection Estabilishes---]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeSuiteConfig -->
+        <test-method is-config="true" signature="beforeClassConfig()[pri:0, instance:dataprovider_001.LoginpageTest@40005471]" started-at="2025-08-07T16:27:05 IST" name="beforeClassConfig" finished-at="2025-08-07T16:27:13 IST" duration-ms="7383" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Browser got launch]]>
+            </line>
+            <line>
+              <![CDATA[navigated to login page]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeClassConfig -->
+        <test-method is-config="true" signature="beforeMethodConfig()[pri:0, instance:dataprovider_001.LoginpageTest@40005471]" started-at="2025-08-07T16:27:13 IST" name="beforeMethodConfig" finished-at="2025-08-07T16:27:13 IST" duration-ms="660" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[login sucessfullt]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- beforeMethodConfig -->
+        <test-method signature="loginTest_001()[pri:0, instance:dataprovider_001.LoginpageTest@40005471]" started-at="2025-08-07T16:27:13 IST" name="loginTest_001" finished-at="2025-08-07T16:27:13 IST" duration-ms="56" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest_001 -->
+        <test-method is-config="true" signature="afterSuitConfig()[pri:0, instance:dataprovider_001.LoginpageTest@40005471]" started-at="2025-08-07T16:27:13 IST" name="afterSuitConfig" finished-at="2025-08-07T16:27:13 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[---database connection disconnected--]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- afterSuitConfig -->
+      </class> <!-- dataprovider_001.LoginpageTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
