@@ -12,7 +12,7 @@ public class ExcelFileUtility {
 	
 public String toReadDataFromExcel(String sheetname,int row,int cell) throws EncryptedDocumentException, IOException {
 		
-		FileInputStream fis =new FileInputStream(".\\src\\test\\resources\\testDataA1.xlsx");
+		FileInputStream fis =new FileInputStream("C:\\Users\\DELL\\git\\repository2\\opencartDemoFramework\\src\\test\\resources\\AutomationPractice.xlsx");
 		Workbook wb=WorkbookFactory.create(fis);
 		String work = wb.getSheet(sheetname).getRow(row).getCell(cell).toString();
 		return work;

@@ -52,18 +52,18 @@ public class BaseClass {
 
 	}
 
-	@BeforeMethod(groups = {"smoke","Regerassion"})
-	public void beforeMethodConfig() throws IOException {
-	LoginPage lp=new LoginPage(driver);
-		String USERNAME = putil.toReadDataFromPropertyFile1("username");
-		String PASSWORD = putil.toReadDataFromPropertyFile1("password");
-
-		lp.getUsername().sendKeys(USERNAME);
-		lp.getPassword().sendKeys(PASSWORD);
-		lp.getLoginbutton().click();
-		Reporter.log("login sucessfullt", true);
-
-	}
+//	@BeforeMethod(groups = {"smoke","Regerassion"})
+//	public void beforeMethodConfig() throws IOException {
+//	LoginPage lp=new LoginPage(driver);
+//		String USERNAME = putil.toReadDataFromPropertyFile1("username");
+//		String PASSWORD = putil.toReadDataFromPropertyFile1("password");
+//
+//		lp.getUsername().sendKeys(USERNAME);
+//		lp.getPassword().sendKeys(PASSWORD);
+//		lp.getLoginbutton().click();
+//		Reporter.log("login sucessfullt", true);
+//
+//	}
 
 //	@AfterMethod(groups = {"smoke","Regerassion"})
 //	public void afterMethodConfig() {
@@ -73,15 +73,15 @@ public class BaseClass {
 //		Reporter.log("logout sucsessfully",true);
 //	}
 //
-//	@AfterClass(groups = {"smoke","Regerassion"})
-//	public void afterClass() {
-//		Reporter.log("Browser closed secssesfully", true);
-//		driver.quit();
-//		Reporter.log("browser close sucsessfully", true);
+	@AfterClass(groups = {"smoke","Regerassion"})
+	public void afterClass() {
+	//	Reporter.log("Browser closed secssesfully", true);
+		driver.quit();
+		Reporter.log("browser close sucsessfully", true);
 
-	
+	}
 
-	@AfterSuite(groups = {"smoke","Regerassion"})
+	@AfterSuite
 	public void afterSuitConfig() {
 		Reporter.log("---database connection disconnected--", true);
 	}

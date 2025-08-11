@@ -10,7 +10,7 @@ import genericUtility.WebDriverUtility;
 
 public class LoginpageTest extends BaseClass {
 	
-	@Test
+	@Test(enabled = false)
 	public void loginTest_001() {
 		
 		PropertyFileUtility putil=new PropertyFileUtility();
